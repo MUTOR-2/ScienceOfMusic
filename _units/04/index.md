@@ -384,7 +384,6 @@ subsides.
 description="Schematic representation of the perception of two pure tones
 as a function of their frequency difference. The limits of pitch
 discrimination are narrower than the critical band." width="680px" %}
-(Redrawn from the illustration in Georg Hajdu's lecture materials)
 
 We can see this progression in the curve obtained by Plomp and Levelt
 {% include cite ref="plomp_and_levelt_tonal_consonance" %}. Here, the frequency
@@ -399,11 +398,44 @@ function of frequency difference relative to critical bandwidth."
 width="550px" %}
 (Redrawn from Plomp and Levelt, 1965, Fig. 10)
 
-How does this model account for the consonance of intervals such as
-the fifth and the octave? When we are dealing with complex tones, we must
-consider not only the relationship between their fundamentals, but also
-the relationships between all of their partials. In the following example,
-Plomp and Levelt calculated the dissonance of two complex tones, each
+{% include begin-figure description="Max Example: Critical Band" %}
+<div style="display: block; text-align: center; float: center">
+<iframe width="560" height="315" src="https://www.youtube.com/embed/uE_XlHYJ2Pc" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+{% include end-figure %}
+(Max Patch by Víctor Gutiérrez and John MacCallum)
+
+{% comment %}
+{% include mov-figure src="/MUTOR/assets/videos/unit4_criticalband.mp4" type="mp4" description="Maxpatch example: critical band." width="600px" %}
+{% endcomment %}
+_You can have access to all MUTOR interacive Max patches when you download the [MUTOR github repository](https://github.com/MUTOR-2/ScienceOfMusic) inside the maxpatches folder._
+
+# Complex Tones
+
+The roughness or smoothness of a complex sonority is dependent to some degree
+on the number and configuration of the partials associated with each component
+of the sound. Two pure tones whose frequencies reside outside a critical band
+will be perceived as relatively smooth, however, depending on the interval
+between them, as the number and strength of their partials increases, the
+sonority may increase in roughness if upper partials fall within critical
+bands. For example, when composed of pure tones, a major 7th built on the 
+C above middle C is quite smooth as the two frequencies are well outside 
+the critical band. If overtones are added, however, the first overtone of the 
+lower note will be a minor second away from the fundamental of the top note,
+not only well within the critical band, but within the lower 1/4th of the 
+critical band, which Plomp and Levelt describe as being the area correlated
+with the strongest sense of dissonance.
+
+Interestingly, experiments have shown {% include note author="jm"
+text="need a source for this--i just copied it from the cnmat materials." %}
+that non-musicians tend to rate a major 7th as smooth when it is made up
+of pure tones, while musicians rate it as dissonant, suggesting that our
+pre-existing knowledge and expectations of music, or top-down understanding,
+play a role in the perception of roughness, and giving us another clue that
+answers to questions of consonance and dissonance are not necessarily located
+in the sounding objects.
+
+In the following example,Plomp and Levelt calculated the dissonance of two complex tones, each
 consisting of six harmonics, one with a fundamental frequency of 250Hz
 and the other with a variable fundamental frequency. At certain simple
 frequency ratios, many of the partials coincide, giving rise to local
@@ -431,43 +463,6 @@ description="Dissonance as a function of interval width: two pure tones
 line), with a reference frequency of 440Hz. Dissonance increases
 downward." width="650px" %}
 (Redrawn from Kameoka and Kuriyagawa, 1969)
-
-{% include begin-figure description="Max Example: Critical Band" %}
-<div style="display: block; text-align: center; float: center">
-<iframe width="560" height="315" src="https://www.youtube.com/embed/uE_XlHYJ2Pc" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-</div>
-{% include end-figure %}
-(Max Patch by Víctor Gutiérrez and John MacCallum)
-
-{% comment %}
-{% include mov-figure src="/MUTOR/assets/videos/unit4_criticalband.mp4" type="mp4" description="Maxpatch example: critical band." width="600px" %}
-{% endcomment %}
-_you can have access to all MUTOR interacive maxpatches when you download the [MUTOR github repository](https://github.com/MUTOR-2/ScienceOfMusic) inside the maxpatches folder._
-
-# Complex Tones
-
-The roughness or smoothness of a complex sonority is dependent to some degree
-on the number and configuration of the partials associated with each component
-of the sound. Two pure tones whose frequencies reside outside a critical band
-will be perceived as relatively smooth, however, depending on the interval
-between them, as the number and strength of their partials increases, the
-sonority may increase in roughness if upper partials fall within critical
-bands. For example, when composed of pure tones, a major 7th built on the 
-C above middle C is quite smooth as the two frequencies are well outside 
-the critical band. If overtones are added, however, the first overtone of the 
-lower note will be a minor second away from the fundamental of the top note,
-not only well within the critical band, but within the lower 1/4th of the 
-critical band, which Plomp and Levelt describe as being the area correlated
-with the strongest sense of dissonance.
-
-Interestingly, experiments have shown {% include note author="jm"
-text="need a source for this--i just copied it from the cnmat materials." %}
-that non-musicians tend to rate a major 7th as smooth when it is made up
-of pure tones, while musicians rate it as dissonant, suggesting that our
-pre-existing knowledge and expectations of music, or top-down understanding,
-play a role in the perception of roughness, and giving us another clue that
-answers to questions of consonance and dissonance are not necessarily located
-in the sounding objects.
 
 # Sonorities of More than Two Tones
 
