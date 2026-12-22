@@ -74,6 +74,17 @@ references:
     year: 1965
     doi: '10.1121/1.1909741'
 
+  kameoka_and_kuriyagawa_complex:
+    authors:
+      - firstname: A.
+        lastname: Kameoka
+      - firstname: M.
+        lastname: Kuriyagawa
+    title: 'Consonance Theory Part II: Consonance of Complex Tones and Its Calculation Method'
+    publication: 'The Journal of the Acoustical Society of America 45, 1460-1469'
+    year: 1969
+    doi: '10.1121/1.1911624'
+
   fletcher_auditory_patterns:
     authors:
       - firstname: H.
@@ -355,6 +366,71 @@ musical interval, we have a difficult time hearing them as seperate phenomena
 when they are in the bass register. This also confirms what many musicians
 already know, which is that intervals that are normally considered consonant
 like thirds, can sound rough and dissonant (muddy) in the low register.
+
+What happens, then, as we gradually change the frequency of one of two
+pure tones that are initially in unison? Let's keep the frequency $f_1$
+of the first tone constant and vary the frequency $f_2$ of the second.
+When the two frequencies are very close together, we tend to hear a single
+tone with a pitch corresponding roughly to their mean frequency (assuming
+equal amplitudes). The amplitude of this fused tone fluctuates at the beat
+frequency, given by $|f_2 - f_1|$. As the frequency difference increases,
+the individual beats become more difficult to follow, and we begin to
+experience them as roughness. With a further increase in the frequency
+difference, we are able to distinguish the two pitches, and eventually,
+as the tones move outside one another's critical band, the roughness
+subsides.
+
+{% include img-figure url="./two-tone-perception.svg"
+description="Schematic representation of the perception of two pure tones
+as a function of their frequency difference. The limits of pitch
+discrimination are narrower than the critical band." width="680px" %}
+(Redrawn from the illustration in Georg Hajdu's lecture materials)
+
+We can see this progression in the curve obtained by Plomp and Levelt
+{% include cite ref="plomp_and_levelt_tonal_consonance" %}. Here, the frequency
+difference is expressed as a fraction of the critical bandwidth, and the
+greatest degree of dissonance occurs not at the unison, but at about a
+quarter of the critical bandwidth. As the frequency difference approaches
+the full bandwidth, the two tones become relatively consonant again.
+
+{% include img-figure url="./plomp-levelt-simple.svg"
+description="Consonance and sensory dissonance of two pure tones as a
+function of frequency difference relative to critical bandwidth."
+width="550px" %}
+(Redrawn from Plomp and Levelt, 1965, Fig. 10)
+
+How does this model account for the consonance of intervals such as
+the fifth and the octave? When we are dealing with complex tones, we must
+consider not only the relationship between their fundamentals, but also
+the relationships between all of their partials. In the following example,
+Plomp and Levelt calculated the dissonance of two complex tones, each
+consisting of six harmonics, one with a fundamental frequency of 250Hz
+and the other with a variable fundamental frequency. At certain simple
+frequency ratios, many of the partials coincide, giving rise to local
+minima in dissonance. Notice that the minima at the octave and fifth
+are particularly pronounced.
+
+{% include img-figure url="./plomp-levelt-complex.svg"
+description="Calculated dissonance of two complex tones, each with six
+harmonics. The fundamental of the lower tone is 250Hz. The vertical lines
+indicate the intervals of the equally tempered scale." width="650px" %}
+(Redrawn from Plomp and Levelt, 1965, Fig. 11)
+
+A similar result was obtained by Kameoka and Kuriyagawa in 1969
+{% include cite ref="kameoka_and_kuriyagawa_complex" %}. In their model, we
+can compare the dissonance curve for a pair of pure tones with that for
+a pair of complex tones containing the first six harmonics, this time
+with a reference frequency of 440Hz. Whereas the former displays a broad
+region of dissonance at small intervals, the latter exhibits several local
+minima. The hierarchy of intervals thus depends not only on their
+frequency ratios but also on the spectra of the sounds that make them up.
+
+{% include img-figure url="./kameoka-kuriyagawa.svg"
+description="Dissonance as a function of interval width: two pure tones
+(dashed line) and two complex tones consisting of six harmonics (solid
+line), with a reference frequency of 440Hz. Dissonance increases
+downward." width="650px" %}
+(Redrawn from Kameoka and Kuriyagawa, 1969)
 
 {% include begin-figure description="Max Example: Critical Band" %}
 <div style="display: block; text-align: center; float: center">

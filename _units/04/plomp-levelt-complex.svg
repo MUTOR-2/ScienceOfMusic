@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="510" viewBox="0 0 760 510" role="img"><title>Dissonance of two complex tones</title><desc>Redrawn from Plomp and Levelt Figure 11. A fixed complex tone at 250 Hz and a varying tone each contain six harmonics. Vertical grid lines represent equal temperament.</desc><rect width="100%" height="100%" fill="white"/><g font-family="Arial, Helvetica, sans-serif" fill="#161616" font-size="16">
+<line x1="91" y1="40.0" x2="721" y2="40.0" stroke="#b8b8b8" stroke-width="1"/>
+<text x="79" y="45.0" font-size="16" text-anchor="end">0</text>
+<line x1="91" y1="103.5" x2="721" y2="103.5" stroke="#b8b8b8" stroke-width="1"/>
+<text x="79" y="108.5" font-size="16" text-anchor="end">1</text>
+<line x1="91" y1="167.0" x2="721" y2="167.0" stroke="#b8b8b8" stroke-width="1"/>
+<text x="79" y="172.0" font-size="16" text-anchor="end">2</text>
+<line x1="91" y1="230.5" x2="721" y2="230.5" stroke="#b8b8b8" stroke-width="1"/>
+<text x="79" y="235.5" font-size="16" text-anchor="end">3</text>
+<line x1="91" y1="294.0" x2="721" y2="294.0" stroke="#b8b8b8" stroke-width="1"/>
+<text x="79" y="299.0" font-size="16" text-anchor="end">4</text>
+<line x1="91" y1="357.5" x2="721" y2="357.5" stroke="#b8b8b8" stroke-width="1"/>
+<text x="79" y="362.5" font-size="16" text-anchor="end">5</text>
+<line x1="91" y1="421.0" x2="721" y2="421.0" stroke="#b8b8b8" stroke-width="1"/>
+<text x="79" y="426.0" font-size="16" text-anchor="end">6</text>
+<line x1="130.9512195121951" y1="40" x2="130.9512195121951" y2="421" stroke="#b8b8b8" stroke-width="1"/>
+<line x1="162.3825409988939" y1="40" x2="162.3825409988939" y2="421" stroke="#b8b8b8" stroke-width="1"/>
+<line x1="195.68286612099357" y1="40" x2="195.68286612099357" y2="421" stroke="#b8b8b8" stroke-width="1"/>
+<line x1="230.96333161802374" y1="40" x2="230.96333161802374" y2="421" stroke="#b8b8b8" stroke-width="1"/>
+<line x1="268.3416827639437" y1="40" x2="268.3416827639437" y2="421" stroke="#b8b8b8" stroke-width="1"/>
+<line x1="307.9426663310485" y1="40" x2="307.9426663310485" y2="421" stroke="#b8b8b8" stroke-width="1"/>
+<line x1="349.8984469207248" y1="40" x2="349.8984469207248" y2="421" stroke="#b8b8b8" stroke-width="1"/>
+<line x1="394.3490480505229" y1="40" x2="394.3490480505229" y2="421" stroke="#b8b8b8" stroke-width="1"/>
+<line x1="441.4428194696298" y1="40" x2="441.4428194696298" y2="421" stroke="#b8b8b8" stroke-width="1"/>
+<line x1="491.33693226236585" y1="40" x2="491.33693226236585" y2="421" stroke="#b8b8b8" stroke-width="1"/>
+<line x1="544.1979033920699" y1="40" x2="544.1979033920699" y2="421" stroke="#b8b8b8" stroke-width="1"/>
+<line x1="600.2021514359833" y1="40" x2="600.2021514359833" y2="421" stroke="#b8b8b8" stroke-width="1"/>
+<line x1="659.5365853658536" y1="40" x2="659.5365853658536" y2="421" stroke="#b8b8b8" stroke-width="1"/>
+<text x="130.9512195121951" y="447" font-size="16" text-anchor="middle">250</text>
+<line x1="130.9512195121951" y1="421" x2="130.9512195121951" y2="426" stroke="#161616" stroke-width="1.5"/>
+<text x="236.66829268292685" y="447" font-size="16" text-anchor="middle">300</text>
+<line x1="236.66829268292685" y1="421" x2="236.66829268292685" y2="426" stroke="#161616" stroke-width="1.5"/>
+<text x="342.3853658536585" y="447" font-size="16" text-anchor="middle">350</text>
+<line x1="342.3853658536585" y1="421" x2="342.3853658536585" y2="426" stroke="#161616" stroke-width="1.5"/>
+<text x="448.10243902439026" y="447" font-size="16" text-anchor="middle">400</text>
+<line x1="448.10243902439026" y1="421" x2="448.10243902439026" y2="426" stroke="#161616" stroke-width="1.5"/>
+<text x="553.8195121951219" y="447" font-size="16" text-anchor="middle">450</text>
+<line x1="553.8195121951219" y1="421" x2="553.8195121951219" y2="426" stroke="#161616" stroke-width="1.5"/>
+<text x="659.5365853658536" y="447" font-size="16" text-anchor="middle">500</text>
+<line x1="659.5365853658536" y1="421" x2="659.5365853658536" y2="426" stroke="#161616" stroke-width="1.5"/>
+<path d="M 91 40 H 721 V 421 H 91 Z" fill="none" stroke="#161616" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<g transform="translate(91 40) scale(3.073170731707317 2.309090909090909) translate(-32.5 -13.5)">
+<path d="M 41.5 137 C 42 98 44 43 45.5 14 C 47 43 47 116 49 143 C 51 171 55 171 59 151 C 63 130 67 110 73 97 C 76 91 79 86 80 66 C 82 82 86 83 88 74 C 90 69 90.5 85 92 93 C 97 98 101 82 103 56 C 105 68 108 80 113 86 C 117 93 122 92 125 82 C 129 72 130 45 131 29 C 133 47 133 72 138 84 C 144 95 149 92 153 76 C 157 64 159 43 160.5 35 C 162 47 165 54 170 57 C 175 60 181 61 186 68 C 191 80 197 98 204 96 C 209 95 215 54 217.5 15 C 219 40 221 70 225.5 89" fill="none" stroke="#d500a9" stroke-width="1.25" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<text x="139.5609756097561" y="58" font-size="15" text-anchor="start">1:1</text>
+<text x="236.97560975609755" y="153.22727272727275" font-size="15" text-anchor="end">5:6</text>
+<text x="264.6341463414634" y="167.0818181818182" font-size="15" text-anchor="start">4:5</text>
+<text x="307.6585365853658" y="130.13636363636363" font-size="15" text-anchor="middle">3:4</text>
+<text x="393.7073170731707" y="67.79090909090908" font-size="15" text-anchor="middle">2:3</text>
+<text x="484.3658536585366" y="81.64545454545456" font-size="15" text-anchor="middle">3:5</text>
+<text x="668.1463414634146" y="58" font-size="15" text-anchor="start">1:2</text>
+<text x="406" y="477" font-size="18" text-anchor="middle">Frequency of the varying tone (Hz)</text>
+<text x="26" y="232" font-size="18" text-anchor="middle" transform="rotate(-90 26 232)">Dissonance</text>
+<line x1="47" y1="286" x2="47" y2="357" stroke="#161616" stroke-width="1.4"/>
+<path d="M 43.95524126122139 350.69687028353127 L 47 357 L 50.04475873877861 350.69687028353127" fill="none" stroke="#161616" stroke-width="1.4"/>
+</g></svg>

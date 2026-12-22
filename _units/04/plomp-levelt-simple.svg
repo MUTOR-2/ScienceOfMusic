@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="690" height="490" viewBox="0 0 690 490" role="img"><title>Consonance of two simple tones</title><desc>Consonance reaches a minimum at approximately one quarter of a critical bandwidth; dissonance scale is reversed.</desc><rect width="100%" height="100%" fill="white"/><g font-family="Arial, Helvetica, sans-serif" fill="#161616" font-size="16">
+<line x1="99.0" y1="42" x2="99.0" y2="386" stroke="#b8b8b8" stroke-width="1"/>
+<text x="99.0" y="413" font-size="15" text-anchor="middle">0.0</text>
+<line x1="180.0" y1="42" x2="180.0" y2="386" stroke="#b8b8b8" stroke-width="1"/>
+<text x="180.0" y="413" font-size="15" text-anchor="middle">0.2</text>
+<line x1="261.0" y1="42" x2="261.0" y2="386" stroke="#b8b8b8" stroke-width="1"/>
+<text x="261.0" y="413" font-size="15" text-anchor="middle">0.4</text>
+<line x1="342.0" y1="42" x2="342.0" y2="386" stroke="#b8b8b8" stroke-width="1"/>
+<text x="342.0" y="413" font-size="15" text-anchor="middle">0.6</text>
+<line x1="423.0" y1="42" x2="423.0" y2="386" stroke="#b8b8b8" stroke-width="1"/>
+<text x="423.0" y="413" font-size="15" text-anchor="middle">0.8</text>
+<line x1="504.0" y1="42" x2="504.0" y2="386" stroke="#b8b8b8" stroke-width="1"/>
+<text x="504.0" y="413" font-size="15" text-anchor="middle">1.0</text>
+<line x1="99" y1="42.0" x2="585" y2="42.0" stroke="#b8b8b8" stroke-width="1"/>
+<text x="90" y="47.0" font-size="15" text-anchor="end">1.0</text>
+<text x="594" y="47.0" font-size="15" text-anchor="start">0.0</text>
+<line x1="99" y1="110.8" x2="585" y2="110.8" stroke="#b8b8b8" stroke-width="1"/>
+<text x="90" y="115.8" font-size="15" text-anchor="end">0.8</text>
+<text x="594" y="115.8" font-size="15" text-anchor="start">0.2</text>
+<line x1="99" y1="179.6" x2="585" y2="179.6" stroke="#b8b8b8" stroke-width="1"/>
+<text x="90" y="184.6" font-size="15" text-anchor="end">0.6</text>
+<text x="594" y="184.6" font-size="15" text-anchor="start">0.4</text>
+<line x1="99" y1="248.4" x2="585" y2="248.4" stroke="#b8b8b8" stroke-width="1"/>
+<text x="90" y="253.4" font-size="15" text-anchor="end">0.4</text>
+<text x="594" y="253.4" font-size="15" text-anchor="start">0.6</text>
+<line x1="99" y1="317.2" x2="585" y2="317.2" stroke="#b8b8b8" stroke-width="1"/>
+<text x="90" y="322.2" font-size="15" text-anchor="end">0.2</text>
+<text x="594" y="322.2" font-size="15" text-anchor="start">0.8</text>
+<line x1="99" y1="386.0" x2="585" y2="386.0" stroke="#b8b8b8" stroke-width="1"/>
+<text x="90" y="391.0" font-size="15" text-anchor="end">0.0</text>
+<text x="594" y="391.0" font-size="15" text-anchor="start">1.0</text>
+<path d="M 99 42 H 585 V 386 H 99 Z" fill="none" stroke="#161616" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<g transform="translate(99 42) scale(1.658703071672355 1.34375)">
+<path d="M 0 0 C 3 35 7 76 14 114 C 23 171 36 221 52 246 C 58 256 64 259 73 249 C 90 231 111 183 130 140 C 158 85 188 42 220 23 C 241 11 267 3 293 0" fill="none" stroke="#d500a9" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<text x="342" y="444" font-size="17" text-anchor="middle">Frequency difference (× critical bandwidth)</text>
+<text x="26" y="214" font-size="18" text-anchor="middle" transform="rotate(-90 26 214)">Consonance</text>
+<line x1="41" y1="170" x2="41" y2="108" stroke="#161616" stroke-width="1.4"/>
+<path d="M 44.04475873877861 114.30312971646873 L 41 108 L 37.95524126122139 114.30312971646873" fill="none" stroke="#161616" stroke-width="1.4"/>
+<text x="666" y="214" font-size="18" text-anchor="middle" transform="rotate(90 666 214)">Dissonance</text>
+<line x1="649" y1="260" x2="649" y2="322" stroke="#161616" stroke-width="1.4"/>
+<path d="M 645.9552412612214 315.69687028353127 L 649 322 L 652.0447587387786 315.69687028353127" fill="none" stroke="#161616" stroke-width="1.4"/>
+<text x="342" y="473" font-size="14" text-anchor="middle">Scales are arbitrary.</text>
+</g></svg>

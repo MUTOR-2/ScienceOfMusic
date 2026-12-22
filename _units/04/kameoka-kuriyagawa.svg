@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="620" viewBox="0 0 780 620" role="img"><title>Dissonance of simple and complex tones</title><desc>Kameoka and Kuriyagawa comparison: fundamental only (dashed) and six harmonics (solid) as interval width increases from unison to octave.</desc><rect width="100%" height="100%" fill="white"/><g font-family="Arial, Helvetica, sans-serif" fill="#161616" font-size="16">
+<path d="M 110 42 H 665 V 512 H 110 Z" fill="none" stroke="#161616" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="110" y1="42.0" x2="117" y2="42.0" stroke="#161616" stroke-width="1.5"/>
+<text x="100" y="47.0" font-size="15" text-anchor="end">65</text>
+<line x1="110" y1="72.41176470588235" x2="117" y2="72.41176470588235" stroke="#161616" stroke-width="1.5"/>
+<text x="100" y="77.41176470588235" font-size="15" text-anchor="end">80</text>
+<line x1="110" y1="112.5" x2="117" y2="112.5" stroke="#161616" stroke-width="1.5"/>
+<text x="100" y="117.5" font-size="15" text-anchor="end">100</text>
+<line x1="110" y1="152.58823529411765" x2="117" y2="152.58823529411765" stroke="#161616" stroke-width="1.5"/>
+<text x="100" y="157.58823529411765" font-size="15" text-anchor="end">120</text>
+<line x1="110" y1="191.2941176470588" x2="117" y2="191.2941176470588" stroke="#161616" stroke-width="1.5"/>
+<text x="100" y="196.2941176470588" font-size="15" text-anchor="end">140</text>
+<line x1="110" y1="231.38235294117646" x2="117" y2="231.38235294117646" stroke="#161616" stroke-width="1.5"/>
+<text x="100" y="236.38235294117646" font-size="15" text-anchor="end">160</text>
+<line x1="110" y1="270.0882352941177" x2="117" y2="270.0882352941177" stroke="#161616" stroke-width="1.5"/>
+<text x="100" y="275.0882352941177" font-size="15" text-anchor="end">180</text>
+<line x1="110" y1="308.79411764705884" x2="117" y2="308.79411764705884" stroke="#161616" stroke-width="1.5"/>
+<text x="100" y="313.79411764705884" font-size="15" text-anchor="end">200</text>
+<line x1="110" y1="348.88235294117646" x2="117" y2="348.88235294117646" stroke="#161616" stroke-width="1.5"/>
+<text x="100" y="353.88235294117646" font-size="15" text-anchor="end">220</text>
+<line x1="110" y1="387.5882352941176" x2="117" y2="387.5882352941176" stroke="#161616" stroke-width="1.5"/>
+<text x="100" y="392.5882352941176" font-size="15" text-anchor="end">240</text>
+<line x1="110" y1="426.29411764705884" x2="117" y2="426.29411764705884" stroke="#161616" stroke-width="1.5"/>
+<text x="100" y="431.29411764705884" font-size="15" text-anchor="end">260</text>
+<line x1="110" y1="466.38235294117646" x2="117" y2="466.38235294117646" stroke="#161616" stroke-width="1.5"/>
+<text x="100" y="471.38235294117646" font-size="15" text-anchor="end">285</text>
+<line x1="658" y1="42.0" x2="665" y2="42.0" stroke="#161616" stroke-width="1.5"/>
+<text x="675" y="47.0" font-size="15" text-anchor="start">0</text>
+<line x1="658" y1="81.39705882352942" x2="665" y2="81.39705882352942" stroke="#161616" stroke-width="1.5"/>
+<text x="675" y="86.39705882352942" font-size="15" text-anchor="start">20</text>
+<line x1="658" y1="120.79411764705883" x2="665" y2="120.79411764705883" stroke="#161616" stroke-width="1.5"/>
+<text x="675" y="125.79411764705883" font-size="15" text-anchor="start">40</text>
+<line x1="658" y1="160.19117647058823" x2="665" y2="160.19117647058823" stroke="#161616" stroke-width="1.5"/>
+<text x="675" y="165.19117647058823" font-size="15" text-anchor="start">60</text>
+<line x1="658" y1="199.58823529411765" x2="665" y2="199.58823529411765" stroke="#161616" stroke-width="1.5"/>
+<text x="675" y="204.58823529411765" font-size="15" text-anchor="start">80</text>
+<line x1="658" y1="238.98529411764707" x2="665" y2="238.98529411764707" stroke="#161616" stroke-width="1.5"/>
+<text x="675" y="243.98529411764707" font-size="15" text-anchor="start">100</text>
+<line x1="658" y1="278.38235294117646" x2="665" y2="278.38235294117646" stroke="#161616" stroke-width="1.5"/>
+<text x="675" y="283.38235294117646" font-size="15" text-anchor="start">120</text>
+<line x1="658" y1="317.77941176470586" x2="665" y2="317.77941176470586" stroke="#161616" stroke-width="1.5"/>
+<text x="675" y="322.77941176470586" font-size="15" text-anchor="start">140</text>
+<line x1="658" y1="357.1764705882353" x2="665" y2="357.1764705882353" stroke="#161616" stroke-width="1.5"/>
+<text x="675" y="362.1764705882353" font-size="15" text-anchor="start">160</text>
+<line x1="658" y1="396.5735294117647" x2="665" y2="396.5735294117647" stroke="#161616" stroke-width="1.5"/>
+<text x="675" y="401.5735294117647" font-size="15" text-anchor="start">180</text>
+<line x1="658" y1="435.97058823529414" x2="665" y2="435.97058823529414" stroke="#161616" stroke-width="1.5"/>
+<text x="675" y="440.97058823529414" font-size="15" text-anchor="start">200</text>
+<line x1="658" y1="475.36764705882354" x2="665" y2="475.36764705882354" stroke="#161616" stroke-width="1.5"/>
+<text x="675" y="480.36764705882354" font-size="15" text-anchor="start">220</text>
+<line x1="136.92164179104478" y1="506" x2="136.92164179104478" y2="512" stroke="#161616" stroke-width="1.5"/>
+<text x="136.92164179104478" y="537" font-size="15" text-anchor="middle">0</text>
+<line x1="178.54664179104475" y1="506" x2="178.54664179104475" y2="512" stroke="#161616" stroke-width="1.5"/>
+<text x="178.54664179104475" y="537" font-size="15" text-anchor="middle">1</text>
+<line x1="220.17164179104478" y1="506" x2="220.17164179104478" y2="512" stroke="#161616" stroke-width="1.5"/>
+<text x="220.17164179104478" y="537" font-size="15" text-anchor="middle">2</text>
+<line x1="261.7966417910448" y1="506" x2="261.7966417910448" y2="512" stroke="#161616" stroke-width="1.5"/>
+<text x="261.7966417910448" y="537" font-size="15" text-anchor="middle">3</text>
+<line x1="303.42164179104475" y1="506" x2="303.42164179104475" y2="512" stroke="#161616" stroke-width="1.5"/>
+<text x="303.42164179104475" y="537" font-size="15" text-anchor="middle">4</text>
+<line x1="345.04664179104475" y1="506" x2="345.04664179104475" y2="512" stroke="#161616" stroke-width="1.5"/>
+<text x="345.04664179104475" y="537" font-size="15" text-anchor="middle">5</text>
+<line x1="386.6716417910448" y1="506" x2="386.6716417910448" y2="512" stroke="#161616" stroke-width="1.5"/>
+<text x="386.6716417910448" y="537" font-size="15" text-anchor="middle">6</text>
+<line x1="428.2966417910448" y1="506" x2="428.2966417910448" y2="512" stroke="#161616" stroke-width="1.5"/>
+<text x="428.2966417910448" y="537" font-size="15" text-anchor="middle">7</text>
+<line x1="469.92164179104475" y1="506" x2="469.92164179104475" y2="512" stroke="#161616" stroke-width="1.5"/>
+<text x="469.92164179104475" y="537" font-size="15" text-anchor="middle">8</text>
+<line x1="511.54664179104475" y1="506" x2="511.54664179104475" y2="512" stroke="#161616" stroke-width="1.5"/>
+<text x="511.54664179104475" y="537" font-size="15" text-anchor="middle">9</text>
+<line x1="553.1716417910447" y1="506" x2="553.1716417910447" y2="512" stroke="#161616" stroke-width="1.5"/>
+<text x="553.1716417910447" y="537" font-size="15" text-anchor="middle">10</text>
+<line x1="594.7966417910447" y1="506" x2="594.7966417910447" y2="512" stroke="#161616" stroke-width="1.5"/>
+<text x="594.7966417910447" y="537" font-size="15" text-anchor="middle">11</text>
+<line x1="636.4216417910449" y1="506" x2="636.4216417910449" y2="512" stroke="#161616" stroke-width="1.5"/>
+<text x="636.4216417910449" y="537" font-size="15" text-anchor="middle">12</text>
+<g transform="translate(110 42) scale(2.0708955223880596 1.3823529411764706) translate(-38 -8)">
+<path d="M 51 9 C 53 2 56 9 59 27 C 64 60 69 112 86 150 C 105 122 131 103 160 83 C 193 62 231 43 270 30 C 283 25 297 21 304 18" fill="none" stroke="#d500a9" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4"/>
+<path d="M 40 235 C 44 221 45 203 51 185 C 53 214 56 257 63 286 C 67 310 70 316 77 314 C 90 308 104 299 111 290 C 114 283 117 278 119 283 C 122 289 126 279 127 273 C 128 286 138 288 144 281 C 147 275 148 265 149 264 C 150 280 159 280 165 291 C 174 300 185 287 192 228 C 193 254 204 290 211 289 C 218 290 226 274 230 256 C 232 274 238 283 245 280 C 251 269 260 275 274 280 C 283 280 287 240 292 209 L 293 192 C 295 215 295 235 301 243" fill="none" stroke="#d500a9" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<text x="147.27611940298507" y="65.5" font-size="15" text-anchor="start">1:1</text>
+<text x="638.0783582089553" y="59.44117647058823" font-size="15" text-anchor="end">1:2</text>
+<line x1="246.67910447761193" y1="224.47058823529412" x2="213.54477611940297" y2="236.91176470588235" stroke="#161616" stroke-width="1.4"/>
+<path d="M 218.3753766047836 231.84567164015206 L 213.54477611940297 236.91176470588235 L 220.5159325589124 237.54657010589574" fill="none" stroke="#161616" stroke-width="1.4"/>
+<text x="254.96268656716418" y="225.85294117647058" font-size="16" text-anchor="start">Minor second</text>
+<line x1="182.48134328358208" y1="311.55882352941177" x2="141.0634328358209" y2="286.6764705882353" stroke="#161616" stroke-width="1.4"/>
+<path d="M 148.03448178135977 287.3124553356162 L 141.0634328358209 286.6764705882353 L 144.89852238293446 292.53241527424626" fill="none" stroke="#161616" stroke-width="1.4"/>
+<text x="188.6940298507463" y="314.3235294117647" font-size="16" text-anchor="start">Unison</text>
+<text x="551.1007462686567" y="108.3529411764706" font-size="16" text-anchor="middle">1st only</text>
+<text x="563.5261194029852" y="438.7352941176471" font-size="15" text-anchor="middle">1st–6th harmonics</text>
+<text x="136.92164179104478" y="497" font-size="13" text-anchor="middle">440 Hz</text>
+<text x="260.2901417910448" y="497" font-size="13" text-anchor="middle">528</text>
+<text x="302.71901679104474" y="497" font-size="13" text-anchor="middle">550</text>
+<text x="354.4648917910448" y="497" font-size="13" text-anchor="middle">586</text>
+<text x="429.1291417910448" y="497" font-size="13" text-anchor="middle">660</text>
+<text x="505.05314179104477" y="497" font-size="13" text-anchor="middle">733.3</text>
+<text x="636.4216417910449" y="497" font-size="13" text-anchor="middle">880 Hz</text>
+<text x="384" y="579" font-size="18" text-anchor="middle">Interval width (semitones)</text>
+<text x="24" y="277" font-size="18" text-anchor="middle" transform="rotate(-90 24 277)">Absolute dissonance (AD)</text>
+<text x="763" y="277" font-size="18" text-anchor="middle" transform="rotate(90 763 277)">Relative dissonance (RD)</text>
+</g></svg>
