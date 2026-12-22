@@ -303,9 +303,14 @@ attack transient (more on <a href="#onset-of-partials">that</a>
 components that give the sound its more recognizable quality. When
 this happens, the closely spaced partials beat against each other, producing
 the sensations of *beating*, *sensory dissonance*, or *roughness* that we
-discussed in unit 4 {% include note author="jm" text="link to relevant sections of unit" %}
-
-#### Sensory Consonance and Dissonance
+discussed in unit 4 **Sensory Consonance and Dissonance**. {% include note author="jm" text="link to relevant sections of unit" %}
+Similarly, in instruments with a large number of strong upper partials, several 
+of these partials may fall within the same critical band, contributing to the 
+perception of roughness, while their high-frequency energy contributes to a 
+sense of sharpness or brightness. This can be observed in brass instruments 
+such as the trumpet and trombone when played at loud dynamic levels. Far from 
+being undesirable, these timbral qualities can be deliberately exploited to 
+convey excitement and exuberance, as in the climactic passages of big band arrangements.
 
 {% include note author="jm" text="not sure if this needs to be its own subsection" %}
 
